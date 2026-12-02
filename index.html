@@ -890,6 +890,18 @@
       margin-bottom: 8px;
     }
 
+    .format-features {
+      margin: 0;
+      padding-left: 1.1em;
+      color: #4b5565;
+      font-size: .9375rem;
+      line-height: 1.42;
+    }
+
+    .format-features li::marker { color: #4079b4; }
+
+    .format-card .format-unit { margin-top: 8px; }
+
     .price strong {
       color: #204e7c;
       font-size: 20px;
@@ -1096,19 +1108,29 @@
           <h3>Форматы и цены</h3>
           <div class="format-grid">
             <article class="format-card">
+              <h4>Индивидуальные занятия 360</h4>
+              <p class="price"><strong>9 590 ₽</strong> за 4 недели</p>
+              <ul class="format-features">
+                <li>8 занятий по 45 минут</li>
+                <li><strong>4 встречи разговорного клуба</strong> включены в абонемент</li>
+              </ul>
+              <p class="format-unit">≈ 1 199 ₽ за академический час</p>
+            </article>
+            <article class="format-card">
               <h4>Групповые занятия</h4>
               <p class="price"><strong>от 7 990 ₽</strong> за 4 недели</p>
-              <p>8 занятий по 75 минут</p>
+              <ul class="format-features">
+                <li>8 занятий в группе по 90 минут</li>
+              </ul>
+              <p class="format-unit">≈ 499 ₽ за академический час в базовой группе</p>
             </article>
             <article class="format-card">
-              <h4>Индивидуальные занятия</h4>
-              <p class="price"><strong>9 590 ₽</strong> за месяц</p>
-              <p>360 минут занятий и разговорный клуб в подарок</p>
-            </article>
-            <article class="format-card">
-              <h4>Разговорный клуб</h4>
+              <h4>Разговорный клуб отдельно</h4>
               <p class="price"><strong>3 200 ₽</strong> за 4 недели</p>
-              <p>4 встречи по 60 минут</p>
+              <ul class="format-features">
+                <li>4 встречи по 60 минут</li>
+              </ul>
+              <p class="format-unit">800 ₽ за встречу</p>
             </article>
           </div>
           <div class="actions">
