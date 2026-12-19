@@ -1,0 +1,65 @@
+/* English Factory — shared brand lockup, December 2026 */
+@font-face {
+  font-family: "EF Akrobat";
+  src: url("Akrobat-Bold.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+}
+.ef-brand.brand, .ef-brand.footer-company {
+  display: inline-flex;
+  align-items: center;
+  flex: 0 0 auto;
+  gap: 12px;
+  min-width: 0;
+  white-space: nowrap;
+  text-decoration: none;
+  color: #242424;
+}
+.ef-brand .ef-brand__logo {
+  display: block;
+  flex: 0 0 74px;
+  width: 74px;
+  height: 74px;
+  object-fit: contain;
+  box-shadow: none;
+  filter: none;
+  background: transparent;
+  border-radius: 0;
+}
+.ef-brand .ef-brand__name {
+  display: block;
+  border-left: 1.5px solid #242424;
+  padding-left: 12px;
+  color: #242424;
+  font-family: "EF Akrobat", "Arial Narrow", Arial, sans-serif;
+  font-size: 21px;
+  font-weight: 700;
+  letter-spacing: .01em;
+  line-height: 1.04;
+  text-transform: uppercase;
+  white-space: nowrap;
+  margin: 0;
+  max-width: none;
+}
+.ef-brand .ef-brand__name span {
+  display: block;
+  color: inherit;
+  font: inherit;
+  letter-spacing: inherit;
+  margin: 0;
+  max-width: none;
+  white-space: nowrap;
+}
+.ef-brand .ef-brand__name span:last-child { letter-spacing: .081em; }
+@media (max-width: 600px) {
+  .ef-brand.brand, .ef-brand.footer-company { gap: 8px; }
+  .ef-brand .ef-brand__logo { flex-basis: 50px; width: 50px; height: 50px; }
+  .ef-brand .ef-brand__name { font-size: 16px; padding-left: 8px; }
+}
+
+@media (max-width: 360px) {
+  .ef-brand.brand, .ef-brand.footer-company { gap: 6px; }
+  .ef-brand .ef-brand__logo { flex-basis: 42px; width: 42px; height: 42px; }
+  .ef-brand .ef-brand__name { font-size: 14px; padding-left: 6px; }
+}
